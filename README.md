@@ -14,12 +14,12 @@
 
 <img src="./assets/projects.svg" width="92%" alt="proiecte"/>
 
-<sub>
+<p align="center"><sub>
 <a href="https://github.com/Marza-Robert/polihack"><code>polihack</code></a> ·
 <a href="https://github.com/Marza-Robert/brat-robotic-arduino"><code>brat-robotic-arduino</code></a> ·
 <a href="https://github.com/Marza-Robert/proiect-baze-de-date"><code>proiect-baze-de-date</code></a> ·
 <a href="https://github.com/Marza-Robert/algoritmi-fundamentali"><code>algoritmi-fundamentali</code></a>
-</sub>
+</sub></p>
 
 <br/><br/>
 
