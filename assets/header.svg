@@ -23,6 +23,6 @@
 <rect x="480" y="152" width="560" height="2" fill="#fff" class="bar"/>
 <text x="480" y="190" class="sub">Student @ UTCN — Automatică și Calculatoare</text>
 <text x="480" y="238" class="row" style="animation-delay:1.6s"><tspan fill="#555">&gt; </tspan><tspan fill="#8a8a8a">loc:</tspan><tspan fill="#e6e6e6"> Cluj-Napoca, RO</tspan></text><text x="480" y="266" class="row" style="animation-delay:2.1s"><tspan fill="#555">&gt; </tspan><tspan fill="#8a8a8a">focus:</tspan><tspan fill="#e6e6e6"> algoritmi · sisteme · robotică</tspan></text><text x="480" y="294" class="row" style="animation-delay:2.6s"><tspan fill="#555">&gt; </tspan><tspan fill="#8a8a8a">status:</tspan><tspan fill="#e6e6e6"> building something new...</tspan></text>
-<rect x="760" y="280" width="9" height="17" fill="#fff" opacity="0" style="animation:blink 1s step-end 3.4s infinite"/>
+<rect x="822" y="280" width="9" height="17" fill="#fff" opacity="0" style="animation:blink 1s step-end 3.4s infinite"/>
 <rect x="0" y="0" width="1200" height="2" fill="#fff" opacity=".06" style="animation:scan 5s linear infinite"/>
 </svg>
